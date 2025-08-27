@@ -1,0 +1,12 @@
+[package]
+name = "actix_zeromq"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "server"
+
+
+[dependencies]
+actix-web = "4.11.0"
+zmq = "0.10.0"
